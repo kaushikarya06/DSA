@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2630-alternating-digit-sum](https://github.com/kaushikarya06/DSA/tree/master/2630-alternating-digit-sum) |
 | [3625-stone-removal-game](https://github.com/kaushikarya06/DSA/tree/master/3625-stone-removal-game) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/kaushikarya06/DSA/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
+| [4135-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/kaushikarya06/DSA/tree/master/4135-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 ## Two Pointers
 |  |
 | ------- |
