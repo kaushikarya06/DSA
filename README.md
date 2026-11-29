@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1013-fibonacci-number](https://github.com/kaushikarya06/DSA/tree/master/1013-fibonacci-number) |
 | [1236-n-th-tribonacci-number](https://github.com/kaushikarya06/DSA/tree/master/1236-n-th-tribonacci-number) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/kaushikarya06/DSA/tree/master/1421-find-numbers-with-even-number-of-digits) |
+| [1630-count-odd-numbers-in-an-interval-range](https://github.com/kaushikarya06/DSA/tree/master/1630-count-odd-numbers-in-an-interval-range) |
 | [2630-alternating-digit-sum](https://github.com/kaushikarya06/DSA/tree/master/2630-alternating-digit-sum) |
 | [3625-stone-removal-game](https://github.com/kaushikarya06/DSA/tree/master/3625-stone-removal-game) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/kaushikarya06/DSA/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
